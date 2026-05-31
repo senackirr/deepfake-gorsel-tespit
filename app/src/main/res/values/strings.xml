@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Yapay Zeka Derin Kontrol</string>
+
+    <string name="header_start">DERİN KONTROL BAŞLAT</string>
+    <string name="header_scanning">TARANIYOR...</string>
+    <string name="header_real">GERÇEK GÖRSEL</string>
+    <string name="header_fake">DEEPFAKE TESPİT EDİLDİ</string>
+
+    <string name="status_authentic">OTANTİK</string>
+    <string name="status_manipulated">MANİPÜLE</string>
+    <string name="label_confidence">GÜVEN SKORU</string>
+    <string name="label_fake_score">SAHTE SKORU</string>
+
+    <string name="btn_pick">GÖRSEL SEÇ</string>
+    <string name="btn_analyzing">ANALİZ EDİLİYOR...</string>
+    <string name="btn_analyze_again">YENİ ANALİZ BAŞLAT</string>
+
+    <string name="data_pixel">PİKSEL TUTARLILIĞI: 98%</string>
+    <string name="data_face">YÜZ MODELİ: DOĞRULANDI</string>
+</resources>
